@@ -1,0 +1,15 @@
+Jenkins Remoting Architecture
+
+             Jenkins Controller
+                    |
+              Jenkins Remoting
+                    |
+          -----------------------
+          |                     |
+      Linux Agent 1         Linux Agent 2
+          |                     |
+      Remote Build          Remote Build
+          |                     |
+      Workspace 1            Workspace 2
+
+Both agents execute pipeline jobs in parallel.
