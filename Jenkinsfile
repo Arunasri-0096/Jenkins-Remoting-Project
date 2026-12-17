@@ -6,7 +6,7 @@ pipeline {
             parallel {
                 stage('Build on Agent 1') {
                     agent {
-                        label 'linux-agent'
+                        label 'linux-agent-1'
                     }
                     steps {
                         echo 'Building on Agent 1'
