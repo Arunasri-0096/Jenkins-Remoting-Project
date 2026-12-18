@@ -8,19 +8,19 @@ Two remote Linux agents are connected to a Jenkins Controller to distribute work
 
 ## Technologies Used
 
-- Jenkins
-- Docker
-- Linux
-- Jenkins Remoting
-- Java 21
-- Git and GitHub
+* Jenkins
+* Docker
+* Linux
+* Jenkins Remoting
+* Java 21
+* Git and GitHub
 
 ## Architecture
 
-- Jenkins Controller
-- Linux Agent 1
-- Linux Agent 2
-- Docker Network: jenkins-network
+* Jenkins Controller
+* Linux Agent 1
+* Linux Agent 2
+* Docker Network: jenkins-network
 
 ## Project Implementation
 
@@ -36,11 +36,11 @@ Two remote Linux agents are connected to a Jenkins Controller to distribute work
 
 ## Security Implementation
 
-- Jenkins agents run as non-root user jenkins.
-- Separate Docker workspace volumes are configured.
-- Controller executors are disabled.
-- Agent jobs use node labels.
-- Each agent has its own execution environment.
+* Jenkins agents run as non-root user jenkins.
+* Separate Docker workspace volumes are configured.
+* Controller executors are disabled.
+* Agent jobs use node labels.
+* Each agent has its own execution environment.
 
 ## Pipeline Execution
 
@@ -48,8 +48,8 @@ Both remote agents successfully executed pipeline stages.
 
 Parallel execution result:
 
-- Agent 1: SUCCESS
-- Agent 2: SUCCESS
+* Agent 1: SUCCESS
+* Agent 2: SUCCESS
 
 Final Jenkins build status: SUCCESS.
 
@@ -60,3 +60,23 @@ Successfully implemented Jenkins Remoting with two Docker-based Linux agents, pa
 ## Author
 
 DevOps Internship Project
+## Screenshots
+
+
+
+\### Jenkins Dashboard
+
+!\[Jenkins Dashboard](screenshots/jenkins-dashboard.png)
+
+
+
+\### Agent Status
+
+!\[Agent Status](screenshots/agent-status.png)
+
+
+
+\### Parallel Pipeline Execution
+
+!\[Parallel Build](screenshots/parallel-build-success.png)
+
